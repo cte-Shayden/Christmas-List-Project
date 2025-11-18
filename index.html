@@ -1,0 +1,664 @@
+      <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Gaming Christmas Wishlist 2024</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #0f2027 0%, #203a43 50%, #2c5364 100%);
+            color: #fff;
+            min-height: 100vh;
+        }
+
+        /* Navigation */
+        nav {
+            background: rgba(15, 32, 39, 0.95);
+            padding: 1rem 0;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+            backdrop-filter: blur(10px);
+        }
+
+        .nav-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: bold;
+            color: #4fc3f7;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 2rem;
+        }
+
+        .nav-links a {
+            color: #fff;
+            text-decoration: none;
+            transition: color 0.3s;
+            font-weight: 500;
+        }
+
+        .nav-links a:hover {
+            color: #4fc3f7;
+        }
+
+        .santa-tracker-btn {
+            background: linear-gradient(135deg, #ff6b6b, #ee5a6f);
+            padding: 0.5rem 1rem;
+            border-radius: 25px;
+        }
+
+        .santa-tracker-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 4px 15px rgba(255, 107, 107, 0.4);
+        }
+
+        /* Hero Section */
+        .hero {
+            text-align: center;
+            padding: 5rem 2rem;
+            background: linear-gradient(135deg, rgba(79, 195, 247, 0.1), rgba(238, 90, 111, 0.1));
+            margin-bottom: 3rem;
+        }
+
+        .hero h1 {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+            text-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+            animation: glow 2s ease-in-out infinite alternate;
+        }
+
+        @keyframes glow {
+            from {
+                text-shadow: 0 2px 10px rgba(79, 195, 247, 0.5);
+            }
+            to {
+                text-shadow: 0 2px 20px rgba(79, 195, 247, 0.8), 0 0 30px rgba(79, 195, 247, 0.4);
+            }
+        }
+
+        .hero p {
+            font-size: 1.3rem;
+            opacity: 0.9;
+        }
+
+        /* Main Content */
+        main {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 2rem;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 2.5rem;
+            margin-bottom: 3rem;
+            text-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+        }
+
+        /* Wishlist Grid */
+        .wishlist-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-bottom: 4rem;
+        }
+
+        .media-card {
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 20px;
+            overflow: hidden;
+            transition: transform 0.3s, box-shadow 0.3s;
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+
+        .media-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 40px rgba(79, 195, 247, 0.3);
+        }
+
+        .card-image {
+            background: linear-gradient(135deg, #4fc3f7, #2196f3);
+            height: 200px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 5rem;
+        }
+
+        .card-content {
+            padding: 1.5rem;
+        }
+
+        .card-content h3 {
+            font-size: 1.5rem;
+            margin-bottom: 1rem;
+            color: #4fc3f7;
+        }
+
+        .card-content p {
+            margin-bottom: 1rem;
+            line-height: 1.6;
+            opacity: 0.9;
+        }
+
+        .price-tag {
+            font-size: 1.8rem;
+            font-weight: bold;
+            color: #81c784;
+            margin-bottom: 1rem;
+        }
+
+        .card-buttons {
+            display: flex;
+            gap: 1rem;
+        }
+
+        .btn {
+            flex: 1;
+            padding: 0.75rem;
+            text-align: center;
+            text-decoration: none;
+            border-radius: 10px;
+            font-weight: bold;
+            transition: all 0.3s;
+        }
+
+        .btn-buy {
+            background: linear-gradient(135deg, #81c784, #66bb6a);
+            color: #fff;
+        }
+
+        .btn-buy:hover {
+            transform: scale(1.05);
+            box-shadow: 0 5px 20px rgba(129, 199, 132, 0.4);
+        }
+
+        .btn-learn {
+            background: rgba(255, 255, 255, 0.2);
+            color: #fff;
+            border: 2px solid rgba(255, 255, 255, 0.3);
+        }
+
+        .btn-learn:hover {
+            background: rgba(255, 255, 255, 0.3);
+            transform: scale(1.05);
+        }
+
+        /* Detail Pages */
+        .detail-page {
+            max-width: 900px;
+            margin: 2rem auto;
+            padding: 2rem;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 20px;
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+
+        .detail-hero {
+            font-size: 8rem;
+            text-align: center;
+            margin-bottom: 2rem;
+        }
+
+        .detail-content h2 {
+            font-size: 2rem;
+            margin-bottom: 1.5rem;
+            color: #4fc3f7;
+        }
+
+        .detail-content p {
+            line-height: 1.8;
+            margin-bottom: 1.5rem;
+            opacity: 0.9;
+        }
+
+        .detail-gallery {
+            display: flex;
+            gap: 1rem;
+            justify-content: center;
+            margin: 2rem 0;
+        }
+
+        .gallery-item {
+            font-size: 4rem;
+            background: rgba(255, 255, 255, 0.1);
+            padding: 2rem;
+            border-radius: 15px;
+            transition: transform 0.3s;
+        }
+
+        .gallery-item:hover {
+            transform: scale(1.1) rotate(5deg);
+        }
+
+        .back-btn {
+            display: inline-block;
+            margin-top: 2rem;
+            padding: 1rem 2rem;
+            background: linear-gradient(135deg, #4fc3f7, #2196f3);
+            color: #fff;
+            text-decoration: none;
+            border-radius: 10px;
+            font-weight: bold;
+            transition: all 0.3s;
+        }
+
+        .back-btn:hover {
+            transform: translateX(-5px);
+            box-shadow: 0 5px 20px rgba(79, 195, 247, 0.4);
+        }
+
+        /* Footer */
+        footer {
+            background: rgba(15, 32, 39, 0.95);
+            padding: 2rem;
+            text-align: center;
+            margin-top: 4rem;
+        }
+
+        footer p {
+            margin: 0.5rem 0;
+            opacity: 0.8;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 2rem;
+            }
+
+            .nav-links {
+                gap: 1rem;
+            }
+
+            .wishlist-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .card-buttons {
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav>
+        <div class="nav-container">
+            <div class="logo">🎮 Gaming Wishlist</div>
+            <div class="nav-links">
+                <a href="#home">Home</a>
+                <a href="#wishlist">Wishlist</a>
+                <a href="https://santatracker.google.com" target="_blank" class="santa-tracker-btn">🎅 Track Santa</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <div class="hero" id="home">
+        <div class="hero-content">
+            <h1>✨ My Gaming Christmas Wishlist 2024 ✨</h1>
+            <p>Level up this Christmas!</p>
+        </div>
+    </div>
+
+    <!-- Main Content -->
+    <main>
+        <h2 class="section-title" id="wishlist">🎁 My Wish List 🎁</h2>
+        
+        <div class="wishlist-grid">
+            <!-- Item 1 -->
+            <div class="media-card">
+                <div class="card-image">🎮</div>
+                <div class="card-content">
+                    <h3>Nintendo Switch 2</h3>
+                    <p>The next generation of Nintendo gaming with enhanced power, better graphics, and all your favorite franchises.</p>
+                    <div class="price-tag">$399.99</div>
+                    <div class="card-buttons">
+                        <a href="https://www.amazon.com" target="_blank" class="btn btn-buy">Buy Now</a>
+                        <a href="#item1" class="btn btn-learn" onclick="showDetail(1)">Learn More</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Item 2 -->
+            <div class="media-card">
+                <div class="card-image">🎯</div>
+                <div class="card-content">
+                    <h3>Portal Collection</h3>
+                    <p>Think with portals! The complete collection of Valve's mind-bending puzzle games that redefined the genre.</p>
+                    <div class="price-tag">$29.99</div>
+                    <div class="card-buttons">
+                        <a href="https://store.steampowered.com" target="_blank" class="btn btn-buy">Buy Now</a>
+                        <a href="#item2" class="btn btn-learn" onclick="showDetail(2)">Learn More</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Item 3 -->
+            <div class="media-card">
+                <div class="card-image">🕹️</div>
+                <div class="card-content">
+                    <h3>Steam Deck OLED</h3>
+                    <p>Take your entire Steam library anywhere with this powerful handheld PC gaming device featuring a stunning OLED display.</p>
+                    <div class="price-tag">$549.99</div>
+                    <div class="card-buttons">
+                        <a href="https://store.steampowered.com" target="_blank" class="btn btn-buy">Buy Now</a>
+                        <a href="#item3" class="btn btn-learn" onclick="showDetail(3)">Learn More</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Item 4 -->
+            <div class="media-card">
+                <div class="card-image">🎮</div>
+                <div class="card-content">
+                    <h3>8BitDo Ultimate Controller</h3>
+                    <p>Premium wireless controller with Hall Effect sticks, no drift, and compatibility across multiple platforms.</p>
+                    <div class="price-tag">$69.99</div>
+                    <div class="card-buttons">
+                        <a href="https://www.amazon.com" target="_blank" class="btn btn-buy">Buy Now</a>
+                        <a href="#item4" class="btn btn-learn" onclick="showDetail(4)">Learn More</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Item 5 -->
+            <div class="media-card">
+                <div class="card-image">👾</div>
+                <div class="card-content">
+                    <h3>Zelda: Tears of the Kingdom</h3>
+                    <p>Explore the vast kingdom of Hyrule in this epic adventure that takes exploration to new heights.</p>
+                    <div class="price-tag">$69.99</div>
+                    <div class="card-buttons">
+                        <a href="https://www.amazon.com" target="_blank" class="btn btn-buy">Buy Now</a>
+                        <a href="#item5" class="btn btn-learn" onclick="showDetail(5)">Learn More</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Item 6 -->
+            <div class="media-card">
+                <div class="card-image">🎧</div>
+                <div class="card-content">
+                    <h3>HyperX Cloud III Headset</h3>
+                    <p>Premium gaming headset with crystal-clear audio, comfortable design, and pro-grade microphone.</p>
+                    <div class="price-tag">$99.99</div>
+                    <div class="card-buttons">
+                        <a href="https://www.amazon.com" target="_blank" class="btn btn-buy">Buy Now</a>
+                        <a href="#item6" class="btn btn-learn" onclick="showDetail(6)">Learn More</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+ <!-- Detail Pages (Hidden by default) -->
+<div id="detail-pages" style="display: none;">
+
+    <!-- Item 1 Detail -->
+    <div id="item1-detail" class="detail-page">
+        <div class="detail-hero">🎮</div>
+        <div class="detail-content">
+            <h2>Nintendo Switch 2 - Detailed Information</h2>
+            <p>
+                The Nintendo Switch 2 is the highly anticipated successor to the original Switch, 
+                featuring stronger hardware, improved graphics, and updated Joy-Con technology that 
+                eliminates drift entirely. Designed with a hybrid focus, the Switch 2 maintains the 
+                portability fans love while delivering performance closer to modern consoles.
+            </p>
+
+            <p>
+                The upgraded 8-inch OLED display brings vibrant colors and improved brightness, while 
+                the new NVIDIA-powered chipset provides smoother gameplay, faster load times, and better 
+                battery efficiency. The system supports both handheld and docked play, with the new dock 
+                capable of outputting 4K resolution with dynamic upscaling.
+            </p>
+
+            <p>
+                Backward compatibility means your existing Switch library works seamlessly. Many games 
+                even benefit from improved frame rates thanks to the stronger hardware. With enhanced 
+                online features, revamped menus, and better Bluetooth audio support, the Switch 2 feels 
+                like the modern upgrade fans have been waiting for.
+            </p>
+
+            <div class="detail-gallery">
+                <div class="gallery-item">🎮</div>
+                <div class="gallery-item">🕹️</div>
+                <div class="gallery-item">📺</div>
+            </div>
+
+            <a href="#" class="back-btn" onclick="hideDetail()">← Back to Wishlist</a>
+        </div>
+    </div>
+
+    <!-- Item 2 Detail -->
+    <div id="item2-detail" class="detail-page">
+        <div class="detail-hero">🎯</div>
+        <div class="detail-content">
+            <h2>Portal Collection - Detailed Information</h2>
+            <p>
+                The Portal Collection brings together two of the most beloved puzzle games ever made: 
+                Portal and Portal 2. These iconic games revolutionized first-person puzzle-solving with 
+                the portal gun, allowing players to create linked entry and exit points on surfaces to 
+                solve challenges in mind-bending ways.
+            </p>
+
+            <p>
+                The first game focuses on clever, isolated test chambers as you’re guided (and mocked) by 
+                the legendary AI GLaDOS. The second game expands the narrative and gameplay significantly—
+                featuring larger puzzles, new mechanics like propulsion gels, light bridges, excursion funnels, 
+                and a full cinematic storyline.
+            </p>
+
+            <p>
+                Portal 2 also includes a fully cooperative campaign starring P-Body and ATLAS, two robot 
+                test subjects designed for multiplayer puzzles that require coordination, timing, and 
+                hilarious teamwork. The writing, humor, and puzzle design are still unmatched today.
+            </p>
+
+            <div class="detail-gallery">
+                <div class="gallery-item">🎯</div>
+                <div class="gallery-item">🤖</div>
+                <div class="gallery-item">🍰</div>
+            </div>
+
+            <a href="#" class="back-btn" onclick="hideDetail()">← Back to Wishlist</a>
+        </div>
+    </div>
+
+    <!-- Item 3 Detail -->
+    <div id="item3-detail" class="detail-page">
+        <div class="detail-hero">🕹️</div>
+        <div class="detail-content">
+            <h2>Steam Deck OLED - Detailed Information</h2>
+            <p>
+                The Steam Deck OLED refreshes Valve’s handheld PC with a stunning HDR OLED screen, 
+                improved battery life, better cooling, and a more responsive feel overall. It maintains 
+                full access to your Steam library while running a specialized Linux-based operating system 
+                designed for handheld gaming.
+            </p>
+
+            <p>
+                The 7.4-inch OLED display offers deep blacks, perfect contrast, and vibrant colors, 
+                making games look noticeably better than on the original LCD model. Battery improvements 
+                (up to 12 hours in lighter games) and a more efficient APU reduce heat and extend gameplay.
+            </p>
+
+            <p>
+                The controls include full-sized analog sticks with capacitive sensors, dual trackpads, 
+                gyro aiming, and back buttons for advanced inputs. The Deck can also dock to a monitor 
+                for full desktop usage—making it both a handheld and a compact PC in one.
+            </p>
+
+            <div class="detail-gallery">
+                <div class="gallery-item">🕹️</div>
+                <div class="gallery-item">💻</div>
+                <div class="gallery-item">🎮</div>
+            </div>
+
+            <a href="#" class="back-btn" onclick="hideDetail()">← Back to Wishlist</a>
+        </div>
+    </div>
+
+    <!-- Item 4 Detail -->
+    <div id="item4-detail" class="detail-page">
+        <div class="detail-hero">🎮</div>
+        <div class="detail-content">
+            <h2>8BitDo Ultimate Controller - Detailed Information</h2>
+            <p>
+                The 8BitDo Ultimate Controller is regarded as one of the best third-party controllers 
+                available today. Featuring Hall Effect joysticks—magnetic sensors that never wear down—it 
+                completely eliminates stick drift, a major issue with modern controllers.
+            </p>
+
+            <p>
+                The controller supports low-latency 2.4GHz wireless, Bluetooth, and wired connections. 
+                Paired with 8BitDo’s Ultimate Software, you can fine-tune button mapping, trigger sensitivity, 
+                vibration strength, and more with a clean, user-friendly interface.
+            </p>
+
+            <p>
+                It also comes with a charging dock that doubles as a wireless receiver, ensuring your 
+                controller is always charged and ready. The ergonomic grip, responsive buttons, and 
+                programmable back paddles make it ideal for both casual and competitive gaming.
+            </p>
+
+            <div class="detail-gallery">
+                <div class="gallery-item">🎮</div>
+                <div class="gallery-item">🔋</div>
+                <div class="gallery-item">💡</div>
+            </div>
+
+            <a href="#" class="back-btn" onclick="hideDetail()">← Back to Wishlist</a>
+        </div>
+    </div>
+
+    <!-- Item 5 Detail -->
+    <div id="item5-detail" class="detail-page">
+        <div class="detail-hero">👾</div>
+        <div class="detail-content">
+            <h2>Zelda: Tears of the Kingdom - Detailed Information</h2>
+            <p>
+                Tears of the Kingdom is Nintendo’s massive sequel to Breath of the Wild, expanding the 
+                open-world formula with new mechanics, new regions, and a deeper storyline. Link gains 
+                new powers such as Ultrahand (object building), Fuse (item combination), Ascend (vertical 
+                movement), and Recall (time reversal), all of which reshape how players solve puzzles and 
+                explore the world.
+            </p>
+
+            <p>
+                The world is divided into three layers: the vast surface, floating sky islands, and 
+                the eerie underground Depths—each with unique challenges and rewards. The game encourages 
+                creativity, letting players build vehicles, contraptions, bridges, and weapons using 
+                nearly anything found in the environment.
+            </p>
+
+            <p>
+                The story explores ancient mysteries, new characters, and expanded lore, while the 
+                physics system and emergent gameplay lead to endless experimentation. With hundreds 
+                of hours of exploration, it's one of Nintendo’s deepest open-world experiences.
+            </p>
+
+            <div class="detail-gallery">
+                <div class="gallery-item">👾</div>
+                <div class="gallery-item">⚔️</div>
+                <div class="gallery-item">🏔️</div>
+            </div>
+
+            <a href="#" class="back-btn" onclick="hideDetail()">← Back to Wishlist</a>
+        </div>
+    </div>
+
+    <!-- Item 6 Detail -->
+    <div id="item6-detail" class="detail-page">
+        <div class="detail-hero">🎧</div>
+        <div class="detail-content">
+            <h2>HyperX Cloud III Headset - Detailed Information</h2>
+            <p>
+                The HyperX Cloud III continues the legacy of the Cloud series with improved angled 53mm 
+                drivers that provide clear highs, rich mids, and powerful bass. Its sound signature is 
+                designed for gaming, offering accurate positional audio to enhance awareness in shooters 
+                and immersive depth in single-player titles.
+            </p>
+
+            <p>
+                Comfort remains one of HyperX’s strengths—featuring premium memory foam ear cushions, 
+                breathable padding, and a sturdy aluminum frame. The detachable noise-cancelling microphone 
+                provides high-quality voice clarity with a built-in pop filter and an easy flip-to-mute design.
+            </p>
+
+            <p>
+                The headset supports PC, PlayStation, Xbox, Nintendo Switch, and mobile devices. On PC, 
+                DTS Headphone:X Spatial Audio offers expanded surround sound, making movies and games 
+                feel more immersive. The braided cable and simple onboard controls add durability and 
+                convenience for everyday use.
+            </p>
+
+            <div class="detail-gallery">
+                <div class="gallery-item">🎧</div>
+                <div class="gallery-item">🎤</div>
+                <div class="gallery-item">🎮</div>
+            </div>
+
+            <a href="#" class="back-btn" onclick="hideDetail()">← Back to Wishlist</a>
+        </div>
+    </div>
+
+</div>
+
+    <!-- JavaScript for Detail Pages -->
+   <script>
+    function showDetail(id) {
+        document.getElementById("detail-pages").style.display = "block";
+
+        // Hide all detail pages
+        for (let i = 1; i <= 6; i++) {
+            let page = document.getElementById("item" + i + "-detail");
+            if (page) page.style.display = "none";
+        }
+
+        // Show the selected one
+        document.getElementById("item" + id + "-detail").style.display = "block";
+
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function hideDetail() {
+        document.getElementById("detail-pages").style.display = "none";
+        window.scrollTo({
+            top: document.getElementById("wishlist").offsetTop,
+            behavior: 'smooth'
+        });
+    }
+</script>
+
+    <!-- Footer -->
+    <footer>
+        <p>🎄 Made with holiday cheer and gaming spirit 🎮</p>
+        <p>© 2024 My Gaming Christmas Wishlist</p>
+    </footer>
+
+</body>
+</html>
